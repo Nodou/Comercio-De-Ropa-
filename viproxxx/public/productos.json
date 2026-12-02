@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "titulo": "Nike Air Max 90",
+    "nombre": "Nike Air Max 90",
+    "marca": "Nike",
+    "precio": 120000,
+    "color": "Rojo",
+    "imagen": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+    "descripcion": "Diseño clásico con cámara de aire visible para máxima comodidad urbana.",
+    "talle": "7 US, 8 US, 8.5 US, 9.5 US",
+    "talles": [
+      "7 US",
+      "8 US",
+      "8.5 US",
+      "9.5 US"
+    ],
+    "usuario_id": 0,
+    "usuario_nombre": "VIPROXXX",
+    "creado": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "titulo": "Adidas Ultraboost",
+    "nombre": "Adidas Ultraboost",
+    "marca": "Adidas",
+    "precio": 145000,
+    "color": "Negro",
+    "imagen": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=400",
+    "descripcion": "Zapatillas de alto rendimiento con amortiguación de máxima respuesta.",
+    "talle": "8 US, 9 US, 10 US, 11 US",
+    "talles": [
+      "8 US",
+      "9 US",
+      "10 US",
+      "11 US"
+    ],
+    "usuario_id": 0,
+    "usuario_nombre": "VIPROXXX",
+    "creado": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "titulo": "Puma RS-X",
+    "nombre": "Puma RS-X",
+    "marca": "Puma",
+    "precio": 98000,
+    "color": "Blanco",
+    "imagen": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400",
+    "descripcion": "Silueta robusta con mezcla de colores y comodidad retro.",
+    "talle": "7 US, 8 US, 9 US, 10 US",
+    "talles": [
+      "7 US",
+      "8 US",
+      "9 US",
+      "10 US"
+    ],
+    "usuario_id": 0,
+    "usuario_nombre": "VIPROXXX",
+    "creado": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "titulo": "New Balance 574",
+    "nombre": "New Balance 574",
+    "marca": "New Balance",
+    "precio": 110000,
+    "color": "Gris",
+    "imagen": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=400",
+    "descripcion": "Un clásico versátil con estilo atemporal para todos los días.",
+    "talle": "7 US, 8.5 US, 9.5 US, 10 US",
+    "talles": [
+      "7 US",
+      "8.5 US",
+      "9.5 US",
+      "10 US"
+    ],
+    "usuario_id": 0,
+    "usuario_nombre": "VIPROXXX",
+    "creado": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "titulo": "Nike Dunk Low",
+    "nombre": "Nike Dunk Low",
+    "marca": "Nike",
+    "precio": 135000,
+    "color": "Azul",
+    "imagen": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400",
+    "descripcion": "Icono del streetwear con acabado premium y gran presencia.",
+    "talle": "7 US, 8 US, 9 US, 11 US",
+    "talles": [
+      "7 US",
+      "8 US",
+      "9 US",
+      "11 US"
+    ],
+    "usuario_id": 0,
+    "usuario_nombre": "VIPROXXX",
+    "creado": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "titulo": "Converse Chuck 70",
+    "nombre": "Converse Chuck 70",
+    "marca": "Converse",
+    "precio": 85000,
+    "color": "Negro",
+    "imagen": "https://images.unsplash.com/photo-1463100099107-aa0980c362e6?w=400",
+    "descripcion": "Lona reforzada y suela vintage para un look auténtico.",
+    "talle": "7 US, 8 US, 8.5 US, 9 US, 10 US",
+    "talles": [
+      "7 US",
+      "8 US",
+      "8.5 US",
+      "9 US",
+      "10 US"
+    ],
+    "usuario_id": 0,
+    "usuario_nombre": "VIPROXXX",
+    "creado": "2026-01-01T00:00:00.000Z"
+  }
+]
