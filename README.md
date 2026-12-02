@@ -17,6 +17,6 @@ el cd es para ir a la carpeta
 el node server.js es para prender el server
 
 
-desoues de prenderel server copia y pega esto **http://localhost:3000** en el navegador o sino ejecuta el codigo osea F5 y te deberia llevar
+desoues de prenderel server copia y pega esto **http://localhost:8080** en el navegador o sino ejecuta el codigo osea F5 y te deberia llevar
 
 cualquier cos msg 
